@@ -1,0 +1,1484 @@
+//1. API perkiraan cuaca
+{
+  "data": [
+    {
+      "lokasi": {
+        "adm1": "31",
+        "adm2": "31.71",
+        "adm3": "31.71.01",
+        "adm4": "31.71.01.1001",
+        "provinsi": "DKI Jakarta",
+        "kotkab": "Kota Adm. Jakarta Pusat",
+        "kecamatan": "Gambir",
+        "desa": "Gambir",
+        "lon": 106.8267073562,
+        "lat": -6.1763842693,
+        "timezone": "+0700",
+        "type": "adm4"
+      },
+      "cuaca": [
+        [
+          {
+            "datetime": "2026-12-18T07:00:00Z",
+            "t": 28,
+            "tcc": 100,
+            "weather": 61,
+            "weather_desc": "Hujan Ringan",
+            "weather_desc_en": "Light Rain",
+            "wd_deg": 262,
+            "wd": "SW",
+            "wd_to": "NE",
+            "ws": 1,
+            "hu": 82,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "7-8",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/hujan ringan-am.svg",
+            "utc_datetime": "2026-12-18 07:00:00",
+            "local_datetime": "2026-12-18 14:00:00"
+          },
+          {
+            "datetime": "2026-12-18T10:00:00Z",
+            "t": 28,
+            "tcc": 100,
+            "weather": 3,
+            "weather_desc": "Berawan",
+            "weather_desc_en": "Mostly Cloudy",
+            "wd_deg": 155,
+            "wd": "SE",
+            "wd_to": "NW",
+            "ws": 1.9,
+            "hu": 88,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "10-11",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-am.svg",
+            "utc_datetime": "2026-12-18 10:00:00",
+            "local_datetime": "2026-12-18 17:00:00"
+          },
+          {
+            "datetime": "2026-12-18T13:00:00Z",
+            "t": 27,
+            "tcc": 100,
+            "weather": 3,
+            "weather_desc": "Berawan",
+            "weather_desc_en": "Mostly Cloudy",
+            "wd_deg": 187,
+            "wd": "S",
+            "wd_to": "N",
+            "ws": 2.8,
+            "hu": 90,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "13-14",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-pm.svg",
+            "utc_datetime": "2026-12-18 13:00:00",
+            "local_datetime": "2026-12-18 20:00:00"
+          },
+          {
+            "datetime": "2026-12-18T16:00:00Z",
+            "t": 26,
+            "tcc": 100,
+            "weather": 61,
+            "weather_desc": "Hujan Ringan",
+            "weather_desc_en": "Light Rain",
+            "wd_deg": 197,
+            "wd": "S",
+            "wd_to": "N",
+            "ws": 3.4,
+            "hu": 92,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "16-17",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/hujan ringan-pm.svg",
+            "utc_datetime": "2026-12-18 16:00:00",
+            "local_datetime": "2026-12-18 23:00:00"
+          }
+        ],
+        [
+          {
+            "datetime": "2026-12-18T19:00:00Z",
+            "t": 25,
+            "tcc": 98,
+            "weather": 3,
+            "weather_desc": "Berawan",
+            "weather_desc_en": "Mostly Cloudy",
+            "wd_deg": 268,
+            "wd": "SW",
+            "wd_to": "NE",
+            "ws": 3.3,
+            "hu": 95,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "19-20",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-pm.svg",
+            "utc_datetime": "2026-12-18 19:00:00",
+            "local_datetime": "2026-12-19 02:00:00"
+          },
+          {
+            "datetime": "2026-12-18T22:00:00Z",
+            "t": 26,
+            "tcc": 99,
+            "weather": 3,
+            "weather_desc": "Berawan",
+            "weather_desc_en": "Mostly Cloudy",
+            "wd_deg": 297,
+            "wd": "W",
+            "wd_to": "E",
+            "ws": 5,
+            "hu": 93,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "22-23",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-pm.svg",
+            "utc_datetime": "2026-12-18 22:00:00",
+            "local_datetime": "2026-12-19 05:00:00"
+          },
+          {
+            "datetime": "2026-12-19T01:00:00Z",
+            "t": 28,
+            "tcc": 81,
+            "weather": 2,
+            "weather_desc": "Cerah Berawan",
+            "weather_desc_en": "Partly Cloudy",
+            "wd_deg": 247,
+            "wd": "SW",
+            "wd_to": "NE",
+            "ws": 5.3,
+            "hu": 84,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "25-26",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/cerah berawan-am.svg",
+            "utc_datetime": "2026-12-19 01:00:00",
+            "local_datetime": "2026-12-19 08:00:00"
+          },
+          {
+            "datetime": "2026-12-19T04:00:00Z",
+            "t": 31,
+            "tcc": 94,
+            "weather": 3,
+            "weather_desc": "Berawan",
+            "weather_desc_en": "Mostly Cloudy",
+            "wd_deg": 327,
+            "wd": "NW",
+            "wd_to": "SE",
+            "ws": 4.9,
+            "hu": 70,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "28-29",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-am.svg",
+            "utc_datetime": "2026-12-19 04:00:00",
+            "local_datetime": "2026-12-19 11:00:00"
+          },
+          {
+            "datetime": "2026-12-19T07:00:00Z",
+            "t": 27,
+            "tcc": 100,
+            "weather": 61,
+            "weather_desc": "Hujan Ringan",
+            "weather_desc_en": "Light Rain",
+            "wd_deg": 245,
+            "wd": "SW",
+            "wd_to": "NE",
+            "ws": 5.3,
+            "hu": 89,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "31-32",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/hujan ringan-am.svg",
+            "utc_datetime": "2026-12-19 07:00:00",
+            "local_datetime": "2026-12-19 14:00:00"
+          },
+          {
+            "datetime": "2026-12-19T10:00:00Z",
+            "t": 26,
+            "tcc": 100,
+            "weather": 61,
+            "weather_desc": "Hujan Ringan",
+            "weather_desc_en": "Light Rain",
+            "wd_deg": 77,
+            "wd": "NE",
+            "wd_to": "SW",
+            "ws": 2.8,
+            "hu": 93,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "34-35",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/hujan ringan-am.svg",
+            "utc_datetime": "2026-12-19 10:00:00",
+            "local_datetime": "2026-12-19 17:00:00"
+          },
+          {
+            "datetime": "2026-12-19T13:00:00Z",
+            "t": 27,
+            "tcc": 100,
+            "weather": 3,
+            "weather_desc": "Berawan",
+            "weather_desc_en": "Mostly Cloudy",
+            "wd_deg": 271,
+            "wd": "W",
+            "wd_to": "E",
+            "ws": 2,
+            "hu": 94,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "37-38",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-pm.svg",
+            "utc_datetime": "2026-12-19 13:00:00",
+            "local_datetime": "2026-12-19 20:00:00"
+          },
+          {
+            "datetime": "2026-12-19T16:00:00Z",
+            "t": 26,
+            "tcc": 100,
+            "weather": 3,
+            "weather_desc": "Berawan",
+            "weather_desc_en": "Mostly Cloudy",
+            "wd_deg": 297,
+            "wd": "W",
+            "wd_to": "E",
+            "ws": 1.2,
+            "hu": 95,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "40-41",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-pm.svg",
+            "utc_datetime": "2026-12-19 16:00:00",
+            "local_datetime": "2026-12-19 23:00:00"
+          }
+        ],
+        [
+          {
+            "datetime": "2026-12-19T19:00:00Z",
+            "t": 26,
+            "tcc": 100,
+            "weather": 10,
+            "weather_desc": "Udara Kabur",
+            "weather_desc_en": "Mist/Haze",
+            "wd_deg": 153,
+            "wd": "SE",
+            "wd_to": "NW",
+            "ws": 1.3,
+            "hu": 95,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "43-44",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/udara kabur.svg",
+            "utc_datetime": "2026-12-19 19:00:00",
+            "local_datetime": "2026-12-20 02:00:00"
+          },
+          {
+            "datetime": "2026-12-19T22:00:00Z",
+            "t": 26,
+            "tcc": 97,
+            "weather": 3,
+            "weather_desc": "Berawan",
+            "weather_desc_en": "Mostly Cloudy",
+            "wd_deg": 205,
+            "wd": "S",
+            "wd_to": "N",
+            "ws": 2.6,
+            "hu": 96,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "46-47",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-pm.svg",
+            "utc_datetime": "2026-12-19 22:00:00",
+            "local_datetime": "2026-12-20 05:00:00"
+          },
+          {
+            "datetime": "2026-12-20T01:00:00Z",
+            "t": 29,
+            "tcc": 33,
+            "weather": 1,
+            "weather_desc": "Cerah",
+            "weather_desc_en": "Sunny",
+            "wd_deg": 205,
+            "wd": "S",
+            "wd_to": "N",
+            "ws": 2.6,
+            "hu": 79,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "49-50",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/cerah-am.svg",
+            "utc_datetime": "2026-12-20 01:00:00",
+            "local_datetime": "2026-12-20 08:00:00"
+          },
+          {
+            "datetime": "2026-12-20T04:00:00Z",
+            "t": 29,
+            "tcc": 86,
+            "weather": 2,
+            "weather_desc": "Cerah Berawan",
+            "weather_desc_en": "Partly Cloudy",
+            "wd_deg": 276,
+            "wd": "W",
+            "wd_to": "E",
+            "ws": 7.9,
+            "hu": 80,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "52-53",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/cerah berawan-am.svg",
+            "utc_datetime": "2026-12-20 04:00:00",
+            "local_datetime": "2026-12-20 11:00:00"
+          },
+          {
+            "datetime": "2026-12-20T07:00:00Z",
+            "t": 30,
+            "tcc": 91,
+            "weather": 3,
+            "weather_desc": "Berawan",
+            "weather_desc_en": "Mostly Cloudy",
+            "wd_deg": 276,
+            "wd": "W",
+            "wd_to": "E",
+            "ws": 7.9,
+            "hu": 76,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "55-56",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-am.svg",
+            "utc_datetime": "2026-12-20 07:00:00",
+            "local_datetime": "2026-12-20 14:00:00"
+          },
+          {
+            "datetime": "2026-12-20T10:00:00Z",
+            "t": 28,
+            "tcc": 98,
+            "weather": 3,
+            "weather_desc": "Berawan",
+            "weather_desc_en": "Mostly Cloudy",
+            "wd_deg": 281,
+            "wd": "W",
+            "wd_to": "E",
+            "ws": 10.3,
+            "hu": 87,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "58-59",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-am.svg",
+            "utc_datetime": "2026-12-20 10:00:00",
+            "local_datetime": "2026-12-20 17:00:00"
+          },
+          {
+            "datetime": "2026-12-20T13:00:00Z",
+            "t": 27,
+            "tcc": 99,
+            "weather": 3,
+            "weather_desc": "Berawan",
+            "weather_desc_en": "Mostly Cloudy",
+            "wd_deg": 281,
+            "wd": "W",
+            "wd_to": "E",
+            "ws": 10.3,
+            "hu": 88,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "61-62",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-pm.svg",
+            "utc_datetime": "2026-12-20 13:00:00",
+            "local_datetime": "2026-12-20 20:00:00"
+          },
+          {
+            "datetime": "2026-12-20T16:00:00Z",
+            "t": 26,
+            "tcc": 98,
+            "weather": 3,
+            "weather_desc": "Berawan",
+            "weather_desc_en": "Mostly Cloudy",
+            "wd_deg": 254,
+            "wd": "SW",
+            "wd_to": "NE",
+            "ws": 10.4,
+            "hu": 89,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "64-65",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-pm.svg",
+            "utc_datetime": "2026-12-20 16:00:00",
+            "local_datetime": "2026-12-20 23:00:00"
+          }
+        ]
+      ]
+    }
+  ],
+  "lokasi": {
+    "adm1": "31",
+    "adm2": "31.71",
+    "adm3": "31.71.01",
+    "adm4": "31.71.01.1001",
+    "provinsi": "DKI Jakarta",
+    "kotkab": "Kota Adm. Jakarta Pusat",
+    "kecamatan": "Gambir",
+    "desa": "Gambir",
+    "lon": 106.8267073562,
+    "lat": -6.1763842693,
+    "timezone": "Asia/Jakarta"
+  }
+}
+
+
+//2. API gempa Terbaru
+{
+  "data": [
+    {
+      "lokasi": {
+        "adm1": "31",
+        "adm2": "31.71",
+        "adm3": "31.71.01",
+        "adm4": "31.71.01.1001",
+        "provinsi": "DKI Jakarta",
+        "kotkab": "Kota Adm. Jakarta Pusat",
+        "kecamatan": "Gambir",
+        "desa": "Gambir",
+        "lon": 106.8267073562,
+        "lat": -6.1763842693,
+        "timezone": "+0700",
+        "type": "adm4"
+      },
+      "cuaca": [
+        [
+          {
+            "datetime": "2026-12-18T07:00:00Z",
+            "t": 28,
+            "tcc": 100,
+            "weather": 61,
+            "weather_desc": "Hujan Ringan",
+            "weather_desc_en": "Light Rain",
+            "wd_deg": 262,
+            "wd": "SW",
+            "wd_to": "NE",
+            "ws": 1,
+            "hu": 82,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "7-8",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/hujan ringan-am.svg",
+            "utc_datetime": "2026-12-18 07:00:00",
+            "local_datetime": "2026-12-18 14:00:00"
+          },
+          {
+            "datetime": "2026-12-18T10:00:00Z",
+            "t": 28,
+            "tcc": 100,
+            "weather": 3,
+            "weather_desc": "Berawan",
+            "weather_desc_en": "Mostly Cloudy",
+            "wd_deg": 155,
+            "wd": "SE",
+            "wd_to": "NW",
+            "ws": 1.9,
+            "hu": 88,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "10-11",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-am.svg",
+            "utc_datetime": "2026-12-18 10:00:00",
+            "local_datetime": "2026-12-18 17:00:00"
+          },
+          {
+            "datetime": "2026-12-18T13:00:00Z",
+            "t": 27,
+            "tcc": 100,
+            "weather": 3,
+            "weather_desc": "Berawan",
+            "weather_desc_en": "Mostly Cloudy",
+            "wd_deg": 187,
+            "wd": "S",
+            "wd_to": "N",
+            "ws": 2.8,
+            "hu": 90,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "13-14",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-pm.svg",
+            "utc_datetime": "2026-12-18 13:00:00",
+            "local_datetime": "2026-12-18 20:00:00"
+          },
+          {
+            "datetime": "2026-12-18T16:00:00Z",
+            "t": 26,
+            "tcc": 100,
+            "weather": 61,
+            "weather_desc": "Hujan Ringan",
+            "weather_desc_en": "Light Rain",
+            "wd_deg": 197,
+            "wd": "S",
+            "wd_to": "N",
+            "ws": 3.4,
+            "hu": 92,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "16-17",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/hujan ringan-pm.svg",
+            "utc_datetime": "2026-12-18 16:00:00",
+            "local_datetime": "2026-12-18 23:00:00"
+          }
+        ],
+        [
+          {
+            "datetime": "2026-12-18T19:00:00Z",
+            "t": 25,
+            "tcc": 98,
+            "weather": 3,
+            "weather_desc": "Berawan",
+            "weather_desc_en": "Mostly Cloudy",
+            "wd_deg": 268,
+            "wd": "SW",
+            "wd_to": "NE",
+            "ws": 3.3,
+            "hu": 95,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "19-20",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-pm.svg",
+            "utc_datetime": "2026-12-18 19:00:00",
+            "local_datetime": "2026-12-19 02:00:00"
+          },
+          {
+            "datetime": "2026-12-18T22:00:00Z",
+            "t": 26,
+            "tcc": 99,
+            "weather": 3,
+            "weather_desc": "Berawan",
+            "weather_desc_en": "Mostly Cloudy",
+            "wd_deg": 297,
+            "wd": "W",
+            "wd_to": "E",
+            "ws": 5,
+            "hu": 93,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "22-23",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-pm.svg",
+            "utc_datetime": "2026-12-18 22:00:00",
+            "local_datetime": "2026-12-19 05:00:00"
+          },
+          {
+            "datetime": "2026-12-19T01:00:00Z",
+            "t": 28,
+            "tcc": 81,
+            "weather": 2,
+            "weather_desc": "Cerah Berawan",
+            "weather_desc_en": "Partly Cloudy",
+            "wd_deg": 247,
+            "wd": "SW",
+            "wd_to": "NE",
+            "ws": 5.3,
+            "hu": 84,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "25-26",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/cerah berawan-am.svg",
+            "utc_datetime": "2026-12-19 01:00:00",
+            "local_datetime": "2026-12-19 08:00:00"
+          },
+          {
+            "datetime": "2026-12-19T04:00:00Z",
+            "t": 31,
+            "tcc": 94,
+            "weather": 3,
+            "weather_desc": "Berawan",
+            "weather_desc_en": "Mostly Cloudy",
+            "wd_deg": 327,
+            "wd": "NW",
+            "wd_to": "SE",
+            "ws": 4.9,
+            "hu": 70,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "28-29",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-am.svg",
+            "utc_datetime": "2026-12-19 04:00:00",
+            "local_datetime": "2026-12-19 11:00:00"
+          },
+          {
+            "datetime": "2026-12-19T07:00:00Z",
+            "t": 27,
+            "tcc": 100,
+            "weather": 61,
+            "weather_desc": "Hujan Ringan",
+            "weather_desc_en": "Light Rain",
+            "wd_deg": 245,
+            "wd": "SW",
+            "wd_to": "NE",
+            "ws": 5.3,
+            "hu": 89,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "31-32",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/hujan ringan-am.svg",
+            "utc_datetime": "2026-12-19 07:00:00",
+            "local_datetime": "2026-12-19 14:00:00"
+          },
+          {
+            "datetime": "2026-12-19T10:00:00Z",
+            "t": 26,
+            "tcc": 100,
+            "weather": 61,
+            "weather_desc": "Hujan Ringan",
+            "weather_desc_en": "Light Rain",
+            "wd_deg": 77,
+            "wd": "NE",
+            "wd_to": "SW",
+            "ws": 2.8,
+            "hu": 93,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "34-35",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/hujan ringan-am.svg",
+            "utc_datetime": "2026-12-19 10:00:00",
+            "local_datetime": "2026-12-19 17:00:00"
+          },
+          {
+            "datetime": "2026-12-19T13:00:00Z",
+            "t": 27,
+            "tcc": 100,
+            "weather": 3,
+            "weather_desc": "Berawan",
+            "weather_desc_en": "Mostly Cloudy",
+            "wd_deg": 271,
+            "wd": "W",
+            "wd_to": "E",
+            "ws": 2,
+            "hu": 94,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "37-38",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-pm.svg",
+            "utc_datetime": "2026-12-19 13:00:00",
+            "local_datetime": "2026-12-19 20:00:00"
+          },
+          {
+            "datetime": "2026-12-19T16:00:00Z",
+            "t": 26,
+            "tcc": 100,
+            "weather": 3,
+            "weather_desc": "Berawan",
+            "weather_desc_en": "Mostly Cloudy",
+            "wd_deg": 297,
+            "wd": "W",
+            "wd_to": "E",
+            "ws": 1.2,
+            "hu": 95,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "40-41",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-pm.svg",
+            "utc_datetime": "2026-12-19 16:00:00",
+            "local_datetime": "2026-12-19 23:00:00"
+          }
+        ],
+        [
+          {
+            "datetime": "2026-12-19T19:00:00Z",
+            "t": 26,
+            "tcc": 100,
+            "weather": 10,
+            "weather_desc": "Udara Kabur",
+            "weather_desc_en": "Mist/Haze",
+            "wd_deg": 153,
+            "wd": "SE",
+            "wd_to": "NW",
+            "ws": 1.3,
+            "hu": 95,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "43-44",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/udara kabur.svg",
+            "utc_datetime": "2026-12-19 19:00:00",
+            "local_datetime": "2026-12-20 02:00:00"
+          },
+          {
+            "datetime": "2026-12-19T22:00:00Z",
+            "t": 26,
+            "tcc": 97,
+            "weather": 3,
+            "weather_desc": "Berawan",
+            "weather_desc_en": "Mostly Cloudy",
+            "wd_deg": 205,
+            "wd": "S",
+            "wd_to": "N",
+            "ws": 2.6,
+            "hu": 96,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "46-47",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-pm.svg",
+            "utc_datetime": "2026-12-19 22:00:00",
+            "local_datetime": "2026-12-20 05:00:00"
+          },
+          {
+            "datetime": "2026-12-20T01:00:00Z",
+            "t": 29,
+            "tcc": 33,
+            "weather": 1,
+            "weather_desc": "Cerah",
+            "weather_desc_en": "Sunny",
+            "wd_deg": 205,
+            "wd": "S",
+            "wd_to": "N",
+            "ws": 2.6,
+            "hu": 79,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "49-50",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/cerah-am.svg",
+            "utc_datetime": "2026-12-20 01:00:00",
+            "local_datetime": "2026-12-20 08:00:00"
+          },
+          {
+            "datetime": "2026-12-20T04:00:00Z",
+            "t": 29,
+            "tcc": 86,
+            "weather": 2,
+            "weather_desc": "Cerah Berawan",
+            "weather_desc_en": "Partly Cloudy",
+            "wd_deg": 276,
+            "wd": "W",
+            "wd_to": "E",
+            "ws": 7.9,
+            "hu": 80,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "52-53",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/cerah berawan-am.svg",
+            "utc_datetime": "2026-12-20 04:00:00",
+            "local_datetime": "2026-12-20 11:00:00"
+          },
+          {
+            "datetime": "2026-12-20T07:00:00Z",
+            "t": 30,
+            "tcc": 91,
+            "weather": 3,
+            "weather_desc": "Berawan",
+            "weather_desc_en": "Mostly Cloudy",
+            "wd_deg": 276,
+            "wd": "W",
+            "wd_to": "E",
+            "ws": 7.9,
+            "hu": 76,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "55-56",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-am.svg",
+            "utc_datetime": "2026-12-20 07:00:00",
+            "local_datetime": "2026-12-20 14:00:00"
+          },
+          {
+            "datetime": "2026-12-20T10:00:00Z",
+            "t": 28,
+            "tcc": 98,
+            "weather": 3,
+            "weather_desc": "Berawan",
+            "weather_desc_en": "Mostly Cloudy",
+            "wd_deg": 281,
+            "wd": "W",
+            "wd_to": "E",
+            "ws": 10.3,
+            "hu": 87,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "58-59",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-am.svg",
+            "utc_datetime": "2026-12-20 10:00:00",
+            "local_datetime": "2026-12-20 17:00:00"
+          },
+          {
+            "datetime": "2026-12-20T13:00:00Z",
+            "t": 27,
+            "tcc": 99,
+            "weather": 3,
+            "weather_desc": "Berawan",
+            "weather_desc_en": "Mostly Cloudy",
+            "wd_deg": 281,
+            "wd": "W",
+            "wd_to": "E",
+            "ws": 10.3,
+            "hu": 88,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "61-62",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-pm.svg",
+            "utc_datetime": "2026-12-20 13:00:00",
+            "local_datetime": "2026-12-20 20:00:00"
+          },
+          {
+            "datetime": "2026-12-20T16:00:00Z",
+            "t": 26,
+            "tcc": 98,
+            "weather": 3,
+            "weather_desc": "Berawan",
+            "weather_desc_en": "Mostly Cloudy",
+            "wd_deg": 254,
+            "wd": "SW",
+            "wd_to": "NE",
+            "ws": 10.4,
+            "hu": 89,
+            "vs": null,
+            "vs_text": null,
+            "time_index": "64-65",
+            "analysis_date": "2026-12-18T00:00:00",
+            "image": "https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-pm.svg",
+            "utc_datetime": "2026-12-20 16:00:00",
+            "local_datetime": "2026-12-20 23:00:00"
+          }
+        ]
+      ]
+    }
+  ],
+  "lokasi": {
+    "adm1": "31",
+    "adm2": "31.71",
+    "adm3": "31.71.01",
+    "adm4": "31.71.01.1001",
+    "provinsi": "DKI Jakarta",
+    "kotkab": "Kota Adm. Jakarta Pusat",
+    "kecamatan": "Gambir",
+    "desa": "Gambir",
+    "lon": 106.8267073562,
+    "lat": -6.1763842693,
+    "timezone": "Asia/Jakarta"
+  }
+}
+
+//3.Gempa M 5.0+
+Error: Failed to fetch
+
+//4. Gempa dirasakan
+{
+  "Infogempa": {
+    "gempa": [
+      {
+        "Tanggal": "18 Des 2026",
+        "Jam": "14:06:49 WIB",
+        "DateTime": "2026-12-18T07:06:49+00:00",
+        "Coordinates": "-9.74,121.39",
+        "Lintang": "9.74 LS",
+        "Bujur": "121.39 BT",
+        "Magnitude": "6.8",
+        "Kedalaman": "98 km",
+        "Wilayah": "Pusat gempa berada di laut 103 km barat laut Saburaijua",
+        "Dirasakan": "IV-V Saburaijua, IV Kab. Sumba Timur, III-IV Kab. Bima, III-IV Kota Bima, III-IV Kab. Sumbawa, III-IV Kab. Sumbawa Barat, III-IV Kab. Lombok Timur, III-IV Kab. Lombok Utara, III-IV Kota Mataram, III-IV Kab. Lombok Tengah, III-IV Kab. Ende, III Kab. Manggarai Barat, III Kab. Manggarai, III Kab. Sikka, III Kab. Rote, III Kab. Lembata, III Kab. Kupang, III Kota Kupang, II-III Kab. Sumba Barat Daya, II-III Denpasar, II Kab. Timor Tengah Selatan"
+      },
+      {
+        "Tanggal": "18 Des 2026",
+        "Jam": "11:31:14 WIB",
+        "DateTime": "2026-12-18T04:31:14+00:00",
+        "Coordinates": "-0.48,100.45",
+        "Lintang": "0.48 LS",
+        "Bujur": "100.45 BT",
+        "Magnitude": "3.3",
+        "Kedalaman": "5 km",
+        "Wilayah": "Pusat gempa berada di darat 7 km timur Padang Panjang",
+        "Dirasakan": "II - III Padang Panjang, II - III Tanah Datar"
+      },
+      {
+        "Tanggal": "17 Des 2026",
+        "Jam": "09:48:19 WIB",
+        "DateTime": "2026-12-17T02:48:19+00:00",
+        "Coordinates": "-4.07,121.81",
+        "Lintang": "4.07 LS",
+        "Bujur": "121.81 BT",
+        "Magnitude": "2.8",
+        "Kedalaman": "10 km",
+        "Wilayah": "Pusat gempa berada di darat 9 km Barat Daya Kolaka Timur",
+        "Dirasakan": "II - III Kolaka Timur"
+      },
+      {
+        "Tanggal": "16 Des 2026",
+        "Jam": "07:47:27 WIB",
+        "DateTime": "2026-12-16T00:47:27+00:00",
+        "Coordinates": "-8.33,120.39",
+        "Lintang": "8.33 LS",
+        "Bujur": "120.39 BT",
+        "Magnitude": "3.8",
+        "Kedalaman": "9 km",
+        "Wilayah": "Pusat gempa berada di laut 33 km utara Ruteng Manggarai NTT",
+        "Dirasakan": "III Kab. Manggarai"
+      },
+      {
+        "Tanggal": "15 Des 2026",
+        "Jam": "18:51:58 WIB",
+        "DateTime": "2026-12-15T11:51:58+00:00",
+        "Coordinates": "-0.95,120.34",
+        "Lintang": "0.95 LS",
+        "Bujur": "120.34 BT",
+        "Magnitude": "3.0",
+        "Kedalaman": "5 km",
+        "Wilayah": "Pusat gempa berada di laut 68 km Barat Laut Poso",
+        "Dirasakan": "II-III Parigi"
+      },
+      {
+        "Tanggal": "15 Des 2026",
+        "Jam": "18:17:09 WIB",
+        "DateTime": "2026-12-15T11:17:09+00:00",
+        "Coordinates": "-0.96,120.33",
+        "Lintang": "0.96 LS",
+        "Bujur": "120.33 BT",
+        "Magnitude": "3.2",
+        "Kedalaman": "11 km",
+        "Wilayah": "Pusat gempa berada di darat 67 km barat laut Poso",
+        "Dirasakan": "II-III Parigi"
+      },
+      {
+        "Tanggal": "12 Des 2026",
+        "Jam": "09:05:55 WIB",
+        "DateTime": "2026-12-12T02:05:55+00:00",
+        "Coordinates": "-8.18,118.47",
+        "Lintang": "8.18 LS",
+        "Bujur": "118.47 BT",
+        "Magnitude": "3.8",
+        "Kedalaman": "10 km",
+        "Wilayah": "Pusat gempa berada di laut 39 km utara Dompu",
+        "Dirasakan": "III Bima"
+      },
+      {
+        "Tanggal": "11 Des 2026",
+        "Jam": "15:26:07 WIB",
+        "DateTime": "2026-12-11T08:26:07+00:00",
+        "Coordinates": "4.72,96.80",
+        "Lintang": "4.72 LU",
+        "Bujur": "96.80 BT",
+        "Magnitude": "3.8",
+        "Kedalaman": "3 km",
+        "Wilayah": "Pusat gempa berada di darat 7 km barat Bener Meriah",
+        "Dirasakan": "III-IV Bener Meriah, III-IV Aceh Tengah"
+      },
+      {
+        "Tanggal": "10 Des 2026",
+        "Jam": "18:55:11 WIB",
+        "DateTime": "2026-12-10T11:55:11+00:00",
+        "Coordinates": "-5.35,104.65",
+        "Lintang": "5.35 LS",
+        "Bujur": "104.65 BT",
+        "Magnitude": "3.5",
+        "Kedalaman": "2 km",
+        "Wilayah": "Pusat gempa berada di darat 15 km Utara Tanggamus",
+        "Dirasakan": "III Tanggamus"
+      },
+      {
+        "Tanggal": "10 Des 2026",
+        "Jam": "17:53:29 WIB",
+        "DateTime": "2026-12-10T10:53:29+00:00",
+        "Coordinates": "-8.54,116.04",
+        "Lintang": "8.54 LS",
+        "Bujur": "116.04 BT",
+        "Magnitude": "3.6",
+        "Kedalaman": "7 km",
+        "Wilayah": "Pusat gempa berada di laut 19 km barat laut Lombok Barat",
+        "Dirasakan": "III Kota Mataram , III Kab. Lombok Barat, II Kab. Lombok Tengah"
+      },
+      {
+        "Tanggal": "10 Des 2026",
+        "Jam": "15:17:47 WIB",
+        "DateTime": "2026-12-10T08:17:47+00:00",
+        "Coordinates": "-5.34,104.63",
+        "Lintang": "5.34 LS",
+        "Bujur": "104.63 BT",
+        "Magnitude": "3.3",
+        "Kedalaman": "5 km",
+        "Wilayah": "Pusat gempa berada di darat 16 km utara Tanggamus",
+        "Dirasakan": "II Tanggamus"
+      },
+      {
+        "Tanggal": "10 Des 2026",
+        "Jam": "09:56:47 WIB",
+        "DateTime": "2026-12-10T02:56:47+00:00",
+        "Coordinates": "5.30,95.69",
+        "Lintang": "5.30 LU",
+        "Bujur": "95.69 BT",
+        "Magnitude": "4.6",
+        "Kedalaman": "12 km",
+        "Wilayah": "Pusat gempa berada di darat 11 km timur laut Jantho, Aceh Besar",
+        "Dirasakan": "IV Banda Aceh, IV Aceh Besar, III Aceh Jaya, III Sigli, III Pidie Jaya"
+      },
+      {
+        "Tanggal": "10 Des 2026",
+        "Jam": "01:01:21 WIB",
+        "DateTime": "2026-12-09T18:01:21+00:00",
+        "Coordinates": "-8.89,111.44",
+        "Lintang": "8.89 LS",
+        "Bujur": "111.44 BT",
+        "Magnitude": "5.3",
+        "Kedalaman": "10 km",
+        "Wilayah": "Pusat gempa berada di laut 87 km tenggara Pacitan",
+        "Dirasakan": "III Malang, II-III Pacitan, II-III Trenggalek, II Bantul, II Kulonprogo, II Nganjuk, II Ponorogo, II Tulungagung"
+      },
+      {
+        "Tanggal": "09 Des 2026",
+        "Jam": "19:03:12 WIB",
+        "DateTime": "2026-12-09T12:03:12+00:00",
+        "Coordinates": "-6.20,104.83",
+        "Lintang": "6.20 LS",
+        "Bujur": "104.83 BT",
+        "Magnitude": "4.6",
+        "Kedalaman": "8 km",
+        "Wilayah": "Pusat gempa berada di laut 82 km Selatan Tanggamus",
+        "Dirasakan": "II Bandar Lampung, II Pesawaran"
+      },
+      {
+        "Tanggal": "08 Des 2026",
+        "Jam": "23:27:39 WIB",
+        "DateTime": "2026-12-08T16:27:39+00:00",
+        "Coordinates": "-8.55,116.04",
+        "Lintang": "8.55 LS",
+        "Bujur": "116.04 BT",
+        "Magnitude": "2.6",
+        "Kedalaman": "14 km",
+        "Wilayah": "Pusat gempa berada di laut 18 km Barat Laut Lombok Barat",
+        "Dirasakan": "II Mataram, II Kab. Lombok Tengah"
+      }
+    ]
+  }
+}
+
+//5.Peringatan dini
+<?xml version="1.0" encoding="UTF-8"?>
+    <?xml-stylesheet type="text/xsl" href="/cap/nowcast-rss-style.xsl"?>
+    <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+        <channel>
+            <title>Peringatan Dini Cuaca BMKG</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/rss.xml</link>
+            <description>Peringatan Dini Cuaca dari BMKG (Badan Meteorologi, Klimatologi, dan Geofisika)</description>
+            <atom:link href="https://www.bmkg.go.id/alerts/nowcast/id/rss.xml" rel="self" type="application/rss+xml"/>
+            <language>id</language>
+            <copyright>public domain</copyright>
+            <pubDate>Fri, 18 Dec 2026 08:22:58 +0000</pubDate>
+            <lastBuildDate>Fri, 18 Dec 2026 08:22:58 +0000</lastBuildDate>
+            <docs>http://blogs.law.harvard.edu/tech/rss</docs>
+            
+        <item>
+            <title>Hujan Lebat disertai Petir di Kalimantan Tengah</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CKG20261218006_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 15:25 WIB di sebagian wilayah Kalimantan Tengah, khususnya di ARUT UTARA, BUKIT BATU, KATINGAN KUALA, MIRI MANASA, PAJU EPAT, PANGKALAN LADA, PASAK TALAWANG, SERUYAN HILIR.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 17:00 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.62.006</guid>
+            <pubDate>Fri, 18 Dec 2026 15:15:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Kalimantan Timur</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CKT20261218001_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 16:20 WITA di sebagian wilayah Kalimantan Timur, khususnya di BALIKPAPAN BARAT, BATU SOPANG, KARANGAN, LONG IKIS, SAMBOJA, SEGAH, SEPAKU, TABANG.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 18:20 WITA.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.64.001</guid>
+            <pubDate>Fri, 18 Dec 2026 16:15:00 +0800</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Gorontalo</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CGT20261218003_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 16:30 WITA di sebagian wilayah Gorontalo, khususnya di SUWAWA TIMUR, TALUDITI.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 18:30 WITA.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.75.003</guid>
+            <pubDate>Fri, 18 Dec 2026 16:14:00 +0800</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di DI Yogyakarta</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CYG20261218003_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 15:20 WIB di sebagian wilayah DI Yogyakarta, khususnya di BANGUNTAPAN, BERBAH, DEPOK, GAMPING, GEDANGSARI, GIRIMULYO, GONDOKUSUMAN, JETIS, KALIBAWANG, KARANGMOJO, MLATI, NGAWEN, NGLIPAR, PONJONG, PRAMBANAN, SAMIGALUH, SEMIN, SEYEGAN, TEGALREJO.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 17:00 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.34.003</guid>
+            <pubDate>Fri, 18 Dec 2026 15:14:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Jawa Barat</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CJB20261218002_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 15:10 WIB di sebagian wilayah Jawa Barat, khususnya di ASTANA ANYAR, BALEENDAH, BANDUNG KIDUL, BANJARSARI, BANJARSARI, BOJONG, BOJONGGENTENG, BOJONGLOA KIDUL, BOJONGSOANG, CAMPAKA, CAMPAKAMULYA, CIAMBAR, CIAMPEL, CIBATU, CIBEBER, CICURUG, CIDAHU, CIDOLOG, CIGALONTANG, CIGUGUR, CIJULANG, CIKALONGWETAN, CILEBAK, CIMANGGU, CIMAUNG, CINIRU, CIPEUNDEUY, CIPEUNDUEY, CIREUNGHAS, CISOLOK, CIWARU, CIWIDEY, CUGENANG, DARANGDAN, DAWUAN, DAYEUHKOLOT, GARAWANGI, GEGERBITUNG, GEKBRONG, GUNUNGHALU, JAMPANG KULON, JATILUHUR, KABANDUNGAN, KADUPANDAK, KALAPANUNGGAL, KALIBUNDER, KALIJATI, KARANG JAYA, KARANG KANCANA, KERTASARI, KIARAPEDES, LAKBOK, LANGENSARI, LANGKAPLANCAR, LENGKONG, MALEBER, PAGELARAN, PAMARICAN, PAMEUNGPEUK, PANGALENGAN, PARAKANSALAK, PARIGI, PARUNGKUDA, PASAWAHAN, PASIRJAMBU, PASIRWANGI, PATARUMAN, PLERED, PONDOKSALAM, PURWAKARTA, RANCABALI, REGOL, SALAWU, SAMARANG, SERANGPANJANG, SINDANGKERTA, SUBANG, SUCINARAJA, SUKARESMI, SUKARESMI, SUKASARI, SUKATANI, SURADE, TEGALWARU, WADUK JATILUHUR, WALURAN, WANAYASA, WARUNGKONDANG.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 18:00 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.32.002</guid>
+            <pubDate>Fri, 18 Dec 2026 15:00:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Jambi</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CJI20261218001_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 15:30 WIB di sebagian wilayah Jambi, khususnya di AIR HANGAT, AIR HANGAT TIMUR, AIR HITAM, BAHAR UTARA, BAJUBANG, BANGKO  BARAT, BATANG ASAI, BATANG MERANGIN, BUKITKERMAN, CERMIN NAN GEDANG, DANAU KERINCI, DANAU KERINCI, GUNUNG KERINCI, GUNUNG RAYA, JANGKAT, JANGKAT TIMUR, KELILING DANAU, KUMUN DEBAI, LEMBAH MASURAI, LIMUN, MANDIANGIN, MARO SEBO ILIR, MARO SEBO ULU, MUARA BULIAN, MUARA SIAU, MUARA TEMBESI, PAMENANG SELATAN, PANGKALAN JAMBU, PEMAYUNG, PONDOK TINGGI, SEKERNAN, SITINJAU LAUT, SUNGAI MANAU, TABIR BARAT, TANAH KAMPUNG, TIANG PUMPUNG.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 18:00 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.15.001</guid>
+            <pubDate>Fri, 18 Dec 2026 15:00:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Bali</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CBL20261218005_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 15:59 WITA di sebagian wilayah Bali, khususnya di KUTA.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 17:30 WITA.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.51.005</guid>
+            <pubDate>Fri, 18 Dec 2026 15:58:00 +0800</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Jakarta</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CJK20261218003_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 15:00 WIB di sebagian wilayah Jakarta, khususnya di BABAKAN MADANG, BOGOR SELATAN, CARINGIN, CIAWI, CIGOMBONG, CIGUDEG, CIJERUK, CISARUA, JASINGA, JONGGOL, MEGAMENDUNG, SUKAJAYA, SUKAMAKMUR.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 17:00 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.31.003</guid>
+            <pubDate>Fri, 18 Dec 2026 14:50:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Nusa Tenggara Barat</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CNB20261218007_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 16:00 WITA di sebagian wilayah Nusa Tenggara Barat, khususnya di AIKMEL, ALAS, ALAS BARAT, BATU LANTEH, BATUKLIANG UTARA, BELO, BRANG ENE, BRANG REA, BUER, EMPANG, GANGGA, HU'U, JEREWEH, KEMPO, KILO, KOPANG, LAMBITU, LANGGUDU, LEMBAR, LINGSAR, MADAPANGGA, MALUK, MANGGALEWA, MARONGE, MONTA, MONTONG GADING, NARMADA, ORONG TELU, PAJO, PALIBELO, PEKAT, PLAMPANG, POTO TANO, PRINGGASELA, RASANAE TIMUR, RHEE, SAPE, SEKOTONG, SETELUK, SIKUR, TALIWANG, TAMBORA, UTAN, WAWO, WOHA, WOJA.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 19:00 WITA.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.52.007</guid>
+            <pubDate>Fri, 18 Dec 2026 15:50:00 +0800</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Sulawesi Utara</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CSR20261218004_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 15:50 WITA di sebagian wilayah Sulawesi Utara, khususnya di AMURANG, AMURANG BARAT, AMURANG TIMUR, DUMOGA UTARA, RANOWULU, SILIAN RAYA, TENGA, TOULUAAN, TOULUAAN SELATAN.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 18:30 WITA.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.71.004</guid>
+            <pubDate>Fri, 18 Dec 2026 15:40:00 +0800</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di DI Yogyakarta</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CYG20261218002_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 15:00 WIB di sebagian wilayah DI Yogyakarta, khususnya di DEPOK, GEDANGSARI.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 16:30 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.34.002</guid>
+            <pubDate>Fri, 18 Dec 2026 14:40:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Lampung</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CLG20261218003_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 14:45 WIB di sebagian wilayah Lampung, khususnya di BATU BRAK, BENGKUNAT, BENGKUNAT BELIMBING, BLAMBANGAN UMPU, BULOK, GISTING, KATIBUNG, KEBUN TEBU, KOTA AGUNG, KOTA AGUNG BARAT, KOTA AGUNG TIMUR, LIMAU, NGAMBUR, PARDASUKA, PESISIR SELATAN, PUGUNG, PULAU PANGGUNG, SEMAKA, SUMBER REJO, ULU BELU, WONOSOBO.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 16:00 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.18.003</guid>
+            <pubDate>Fri, 18 Dec 2026 14:35:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Nusa Tenggara Timur</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CNT20261218005_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 15:45 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di AMABI OEFETO, AMABI OEFETO TIMUR, AMANUBAN BARAT, AMANUBAN SELATAN, AMANUBAN TENGAH, AMARASI, AMARASI TIMUR, AMFOANG SELATAN, AMFOANG TENGAH, AMFOANG TIMUR, BATU PUTIH, FATULEU, FATULEU TENGAH, FATUMNASI, KOTA SOE, KUATNANA, KUPANG TENGAH, KUPANG TIMUR, MIOMAFO BARAT, MOLLO SELATAN, MOLLO TENGAH, MUTIS, NUNBENA, OENINO, POLEN, SULAMU, TAEBENU, TAKARI, TOBU.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 18:00 WITA.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.53.005</guid>
+            <pubDate>Fri, 18 Dec 2026 15:30:00 +0800</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Sulawesi Selatan</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CSL20261218004_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 16:00 WITA di sebagian wilayah Sulawesi Selatan, khususnya di BARUPPU, BIRINGKANAYA, BONTOA, BONTOALA, LAU, LIBURENG, MAKASAR, MALILI, MALLLAWA, MANDAI, MAROS BARU, MARUSU, MASAMBA, PANAKUKKANG, PARANGLOE, RAMPI, RONGKONG, SABBANG, SANGGALANGI, SEKO, TALLO, TAMALANREA, TANRALILI, TINGGIMONCONG, TOMPOBULU, TURIKALE, UJUNG PANDANG, UJUNG TANAH, WAJO, WASUPONDA.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 18:00 WITA.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.73.004</guid>
+            <pubDate>Fri, 18 Dec 2026 15:30:00 +0800</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Kalimantan Selatan</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CKS20261218002_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 15:35 WITA di sebagian wilayah Kalimantan Selatan, khususnya di ANGKINANG, ARANIO, BABIRIK, BANJARBARU UTARA, BATI BATI, BUNGUR, DAHA BARAT, DAHA SELATAN, DAHA UTARA, HARUYAN, KALUMPANG, KANDANGAN, KINTAP, KUSAN HULU, LABUAN AMAS SELATAN, LABUAN AMAS UTARA, LOKSADO, MANTEWE, PADANG BATUNG, PARAMASAN, PENGARON, PIANI, SATUI, SIMPUR, SUNGAI PANDAN, SUNGAI PINANG, SUNGAI RAYA, TELAGA BAUNTUNG, TELAGA LANGSAT.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 17:35 WITA.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.63.002</guid>
+            <pubDate>Fri, 18 Dec 2026 15:25:00 +0800</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Kalimantan Barat</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CKB20261218002_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 14:30 WIB di sebagian wilayah Kalimantan Barat, khususnya di MONTERADO, TERENTANG.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 16:30 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.61.002</guid>
+            <pubDate>Fri, 18 Dec 2026 14:20:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Jawa Tengah</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CJH20261218003_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 14:27 WIB di sebagian wilayah Jawa Tengah, khususnya di ADIMULYO, ALIAN, AYAH, BANDAR, BANDONGAN, BANTARKAWUNG, BANYUBIRU, BANYUMAS, BATURETNO, BENER, BOROBUDUR, BRUNO, BUAYAN, BULU, BULU, CANDIMULYO, CAWAS, CEPU, CIMANGGU, CIPARI, DORO, DUKUN, EROMOKO, GEBANG, GETASAN, GOMBONG, GRABAG, JAMBU, JATINOM, JEPON, KAJEN, KAJORAN, KALIANGKRIK, KALIBAWANG, KALIKAJAR, KALIWIRO, KALORAN, KANDANGSERANG, KARANGANYAR, KARANGANYAR, KARANGDOWO, KARANGGAYAM, KARANGGEDE, KARANGNONGKO, KARANGPUCUNG, KARANGSAMBUNG, KEBASEN, KEBONARUM, KEBUMEN, KEDUNGTUBAN, KEMALANG, KEMRANJEN, KEPIL, KERTEK, KLATEN SELATAN, KLATEN UTARA, KLEDUNG, KRANGGAN, KUNDURAN, KUWARASAN, LEBAKBARANG, LIMBANGAN, LUMBIR, MAGELANG SELATAN, MAGELANG TENGAH, MAGELANG UTARA, MANDIRAJA, MANISRENGGO, MANYARAN, MERTOYUDAN, MUNGKID, MUNTILAN, NGABLAK, NGARINGAN, NGAWEN, NGAWEN, NGUNTORONADI, PADURESO, PANINGGARAN, PATIKRAJA, PEDAN, PEJAGOAN, PETUNGKRIYONO, PITURUH, PONCOWARNO, PRINGSURAT, PURING, PURWANEGARA, PURWOREJA KLAMPOK, RAWALO, ROWOKELE, SALAMAN, SAMBONG, SAPURAN, SAWANGAN, SECANG, SELOMERTO, SELOPAMPANG, SEMPOR, SIDOHARJO, SRUMBUNG, SRUWENG, SUMOWONO, SUMPIUH, SURUH, SUSUKAN, SUSUKAN, TALUN, TAMBAK, TAWANGSARI, TEGALREJO, TEMBARAK, TEMPURAN, TIRTOMOYO, TLOGOMULYO, TRUCUK, WADASLINTANG, WADUK GADJAH MUNGKUR, WATUKUMPUL, WERU, WINDUSARI, WIROSARI, WONOSOBO, WONOTUNGGAL, WURYANTORO.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 16:30 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.33.003</guid>
+            <pubDate>Fri, 18 Dec 2026 14:17:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Kalimantan Tengah</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CKG20261218005_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 14:25 WIB di sebagian wilayah Kalimantan Tengah, khususnya di BELANTIKAN RAYA, BULIK, HANAU, KATINGAN KUALA, PAJU EPAT, SERUYAN TENGAH, SUMBER BARITO, SUNGAI BABUAT, TANAH SIANG, TELUK SAMPIT.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 16:10 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.62.005</guid>
+            <pubDate>Fri, 18 Dec 2026 14:15:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Kep. Riau</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CKR20261218004_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 14:25 WIB di sebagian wilayah Kep. Riau, khususnya di BINTAN PESISIR, BINTAN TIMUR, BINTAN UTARA, BUKIT BESTARI, BUNGURAN TIMUR LAUT, BUNGURAN UTARA, GALANG, LINGGA, LINGGA TIMUR, LINGGA UTARA, MANTANG, MIDAI, NONGSA, SELAYAR, SENAYANG, SERI KUALA LOBAM, SINGKEP, SINGKEP BARAT, SINGKEP PESISIR, SINGKEP SELATAN, SUAK MIDAI, SUBI, TANJUNG PINANG BARAT, TANJUNG PINANG TIMUR.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 16:30 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.21.004</guid>
+            <pubDate>Fri, 18 Dec 2026 14:15:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Sumatera Barat</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CSB20261218003_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 14:30 WIB di sebagian wilayah Sumatera Barat, khususnya di 2 X 11 KAYU TANAM, AMPEK NAGARI, BANUHAMPU, BATANG ANAI, BATIPUH, CANDUNG, DANAU KEMBAR, GUNUNG TALANG, IV KOTO, IV NAGARI BAYANG UTARA, KOTO TANGAH, KOTO XI TARUSAN, KURANJI, LIMA KAUM, LUBUK ALUNG, MALALAK, MATUR, PADANG PANJANG BARAT, PADANG PANJANG TIMUR, PARIANGAN, PELEMBAYAN, RAMBATAN, SUNGAI PUA, SUNGAI TARAB, TANJUNG EMAS, TANJUNG RAYA, X KOTO.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 16:30 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.13.003</guid>
+            <pubDate>Fri, 18 Dec 2026 14:15:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Riau</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CRU20261218003_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 14:15 WIB di sebagian wilayah Riau, khususnya di BAGAN SINEMBAH, BONAI DARUSSALAM, DAYUN, GAUNG, GUNUNG SAHILAN, KAMPAR, KAMPAR KIRI HILIR, KAMPAR KIRI HULU, KAMPAR KIRI TENGAH, KAMPAR TIMUR, KEPENUHAN, KUALA CENAKU, KUNTO DARUSSALAM, LANGGAM, LIMA PULUH, LUBUK BATU JAYA, MANDAH, PANGKALAN KURAS, PELANGIRAN, PUJUD, RUMBAI, SAIL, SIBERIDA, TAMBANG, TAMBUSAI UTARA, TAPUNG HILIR, TAPUNG HULU, TEBING TINGGI TIMUR, TUALANG, UKUI.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 17:35 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.14.003</guid>
+            <pubDate>Fri, 18 Dec 2026 14:05:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Jawa Timur</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CJT20261218003_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 14:30 WIB di sebagian wilayah Jawa Timur, khususnya di AJUNG, AMPELGADING, ARJASA, ARJASA, ARJOSARI, BAGOR, BALUNG, BANGILAN, BANGSALSARI, BANTARAN, BANTUR, BANYUANYAR, BARENG, BATU, BATUAN, BESUK, BINAKAL, BLIMBING, BONDOWOSO, BOTOLINGGO, BUDURAN, BULULAWANG, BUMIAJI, CANDI, CERMEE, CURAHDAMI, DAMPIT, DAU, DOKO, DRINGU, DRIYOREJO, GADING, GALIS, GAMBIRAN, GANDUSARI, GAPURA, GARUM, GEDANGAN, GEDANGAN, GENDING, GONDANGLEGI, GRUJUGAN, GUCIALIT, JABUNG, JAMBESARI DARUS SHOLAH, JATIROTO, JELBUK, JUNREJO, KADUR, KALIANGET, KALIBARU, KALISAT, KALITIDU, KALIWATES, KANDANGAN, KANDAT, KARANG PLOSO, KARE, KASEMBON, KEBONAGUNG, KEDEWAN, KEDUNGJAJANG, KEDUNGKANDANG, KENDURUAN, KEPANJEN, KLABANG, KLAKAH, KLOJEN, KOTA SUMENEP, KRAKSAAN, KRAS, KREJENGAN, KRIAN, KROMENGAN, KRUCIL, KURIPAN, KUTOREJO, LARANGAN, LAWANG, LECES, LEDOKOMBO, LOWOKWARU, LUMAJANG, LUMBANG, LUMBANG, MAESAN, MALO, MARON, MAYANG, MLANDINGAN, MODUNG, MOJOSARI, MONTONG, MUMBULSARI, NGADILUWIH, NGADIROJO, NGAJUM, NGANCAR, NGANTANG, NGEBEL, NGLEGOK, NGLUYU, NGULING, OMBEN, PACITAN, PADANG, PAGAK, PAGELARAN, PAKEM, PAKIS, PAKISAJI, PAKUNIRAN, PAKUSARI, PALENGGAAN, PANGGUL, PANTI, PARENGAN, PASRUJAMBE, PATRANG, PEGANTENAN, PESANTREN, PONCOKUSUMO, PONGGOK, PRAMBON, PRINGKUKU, PRONOJIWO, PROPPO, PUDAK, PUJER, PUJON, PULUNG, PUNGGING, PUSPO, RAMBIPUJI, RANDUAGUNG, RANUYOSO, REJOSO, RINGINREJO, ROWOKANGKUNG, SANANKULON, SARADAN, SARONGGI, SAWAHAN, SELOREJO, SEMBORO, SEMPOL, SENDANG, SENDURO, SENORI, SIDOARJO, SILO, SINGGAHAN, SINGOSARI, SOOKO, SUDIMORO, SUKAPURA, SUKODONO, SUKODONO, SUKORAMBI, SUKOSARI, SUKOWONO, SUKUN, SUMBER, SUMBERBARU, SUMBERJAMBE, SUMBERMALANG, SUMBERMANJING WETAN, SUMBERPUCUNG, SUMBERSARI, SUMBERSUKO, SUMBERWRINGIN, TAJINAN, TAMAN KROCOK, TAMANAN, TANGGUL, TAPEN, TEGALAMPEL, TEGALSARI, TEGALSIWALAN, TEKUNG, TEMPUREJO, TENGGARANG, TIRIS, TIRTOYUDO, TLOGOSARI, TONGAS, TOSARI, TRUCUK, TULANGAN, TUMPANG, TUREN, TUTUR, WAGIR, WAJAK, WATES, WLINGI, WONOAYU, WONOSALAM, WONOSARI, WONOSARI.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 17:00 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.35.003</guid>
+            <pubDate>Fri, 18 Dec 2026 14:00:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Sulawesi Tengah</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CSG20261218002_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 14:59 WITA di sebagian wilayah Sulawesi Tengah, khususnya di AMPANA TETE, BANAWA SELATAN, LAGE, LEMBO, LEMBO RAYA, LINDU, LORE PIORE, LUWUK TIMUR, MAMOSALATO, MORI ATAS, PAGIMANA, PAMONA SELATAN, PAMONA TIMUR, PAMONA UTARA, PINEMBANI, POSO KOTA, POSO KOTA SELATAN, POSO KOTA UTARA, POSO PESISIR, POSO PESISIR SELATAN, RIO PAKAVA, SINDUE TOMBUSABORA, TOILI BARAT.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 17:00 WITA.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.72.002</guid>
+            <pubDate>Fri, 18 Dec 2026 14:47:00 +0800</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Maluku Utara</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CMU20261218001_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 16:10 WIT di sebagian wilayah Maluku Utara, khususnya di JAILOLO, JAILOLO SELATAN, KOTA MABA, OBA TENGAH, PULAU TERNATE, WASILE SELATAN, WEDA TENGAH.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 18:15 WIT.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.82.001</guid>
+            <pubDate>Fri, 18 Dec 2026 15:30:00 +0900</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Sumatera Utara</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CSU20261218002_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 14:00 WIB di sebagian wilayah Sumatera Utara, khususnya di BATAHAN, BATANG NATAL, BUKIT MALINTANG, KOTANOPAN, LINGGA BAYU, MUARA BATANG GADIS, MUARA SIPONGI, NATAL, ONAN GANJANG, PAKANTAN, PAKKAT, PANYABUNGAN UTARA, RANTO BAEK, SIABU, SIMANGAMBAT, SIMANGAMBAT, SINUNUKAN, TORGAMBA, ULU PUNGKUT.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 17:00 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.12.002</guid>
+            <pubDate>Fri, 18 Dec 2026 13:30:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Kalimantan Utara</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CKU20261218002_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 14:05 WITA di sebagian wilayah Kalimantan Utara, khususnya di LUMBIS OGONG, MALINAU KOTA, MALINAU SELATAN HULU, MALINAU UTARA, MURUK RIAN, PESO HILIR, SESAYAP.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 16:30 WITA.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.65.002</guid>
+            <pubDate>Fri, 18 Dec 2026 14:04:00 +0800</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Gorontalo</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CGT20261218002_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 14:15 WITA di sebagian wilayah Gorontalo, khususnya di DENGILO, POPAYATO BARAT.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 16:15 WITA.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.75.002</guid>
+            <pubDate>Fri, 18 Dec 2026 14:03:00 +0800</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Banten</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CBT20261218003_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 13:10 WIB di sebagian wilayah Banten, khususnya di ANGSANA, BANJARSARI, BAROS, BOJONGMANIK, CIBALIUNG, CIBEBER, CIBITUNG, CIGEULIS, CIJAKU, CIKEUSAL, CIKEUSIK, CILELES, CILOGRANG, CIMANGGU, CIMARGA, CIPOCOK JAYA, CIRINTEN, CIRUAS, CURUG, GUNUNG SARI, GUNUNGKENCANA, KALANGANYAR, KASEMEN, KRAMATWATU, LEBAK WANGI, MANCAK, MUNJUL, PABUARAN, PETIR, PICUNG, RANGKASBITUNG, SERANG, SINDANGRESMI, SOBANG, SOBANG, SUMUR, TAKTAKAN, WALANTAKA.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 16:00 WIB.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.36.003</guid>
+            <pubDate>Fri, 18 Dec 2026 12:50:00 +0700</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Papua Tengah</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CPT20261218001_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 15:00 WIT di sebagian wilayah Papua Tengah, khususnya di ALAMA, BOWOBADO, HOYA, KUALA KENCANA, TEMBAGAPURA, TIGI TIMUR.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 18:00 WIT.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.94.001</guid>
+            <pubDate>Fri, 18 Dec 2026 14:50:00 +0900</pubDate>
+        </item>
+
+        <item>
+            <title>Hujan Lebat disertai Petir di Maluku</title>
+            <link>https://www.bmkg.go.id/alerts/nowcast/id/CML20261218001_alert.xml</link>
+            <description>Hujan lebat disertai petir akan terjadi pada 18 December 2026, 14:15 WIT di sebagian wilayah Maluku, khususnya di AMAHAI, AMALATU, ARU SELATAN, ARU SELATAN TIMUR, ARU SELATAN UTARA, ARU TENGAH, ARU TENGAH SELATAN, ARU TENGAH TIMUR, ARU UTARA, ARU UTARA TIMUR BATULEY, ELPAPUTIH, HOAT SORBAY, INAMOSOL, KAIRATU, KAIRATU BARAT, KEI KECIL BARAT, KEI KECIL TIMUR, KEI KECIL TIMUR SELATAN, KILMURY, NIRUNMAS, PULAU-PULAU ARU, SELARU, SERAM UTARA, SIR-SIR, TANIMBAR SELATAN, TAYANDO TAM, TEHORU, WER MAKTIAN, WER TAMRIAN, WUAR LABOBAR.
+ Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.
+ Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.
+ Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 17:15 WIT.</description>
+            <author>cuaca.ekstrem@bmkg.go.id (BMKG)</author>
+            <category>Met</category>
+            <guid isPermaLink="false">2.49.0.1.360.0.2026.12.18.08.81.001</guid>
+            <pubDate>Fri, 18 Dec 2026 14:00:00 +0900</pubDate>
+        </item>
+        </channel>
+    </rss>
